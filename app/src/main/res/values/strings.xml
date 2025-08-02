@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BarVolumeCylinder</string>
+    <string name="height">Height</string>
+    <string name="radius">Radius</string>
+    <string name="calculate">Calculate</string>
+    <string name="result">Result</string>
+</resources>
